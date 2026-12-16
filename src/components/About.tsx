@@ -20,7 +20,7 @@ export default function About() {
 
   // Live dynamic telemetry stats
   const [stats, setStats] = useState({
-    linkedinFollowers: 5500,
+    linkedinFollowers: 5740,
     githubFollowers: 33,
     githubRepos: 22,
     isLive: false,
