@@ -18,6 +18,42 @@ interface CuratedProjectDefinition {
 
 const TARGET_PROJECTS: CuratedProjectDefinition[] = [
   {
+    key: "PhoneMon",
+    repoName: "PhoneMon",
+    displayTitle: "PhoneMon",
+    description:
+      "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 128 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+    language: "JavaScript",
+    defaultStars: 5,
+    defaultForks: 1,
+    homepage: "https://sarveshsivasankaran.github.io/PhoneMon/",
+    match: (r) => /phonemon/i.test(r.name),
+  },
+  {
+    key: "Anilingo",
+    repoName: "Anilingo",
+    displayTitle: "Anilingo",
+    description:
+      "Learn Japanese with short anime scenes and tappable subtitles.",
+    language: "JavaScript",
+    defaultStars: 1,
+    defaultForks: 0,
+    homepage: null,
+    match: (r) => /anilingo/i.test(r.name),
+  },
+  {
+    key: "daily-planner",
+    repoName: "daily-planner",
+    displayTitle: "Daily Planner",
+    description:
+      "Monochrome glassmorphic planner for Today, Work, Calendar, Wellness and Money (INR, statement and SMS import).",
+    language: "Dart / Flutter",
+    defaultStars: 1,
+    defaultForks: 0,
+    homepage: null,
+    match: (r) => /daily[-_]?planner/i.test(r.name),
+  },
+  {
     key: "ClaimShield_Nexus",
     repoName: "ClaimShield_Nexus",
     displayTitle: "ClaimShield Nexus",

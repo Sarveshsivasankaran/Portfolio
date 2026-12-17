@@ -264,10 +264,11 @@ export default function About() {
               </h3>
               
               <p style={{ fontFamily: 'Rajdhani, sans-serif', color: 'var(--stone)', fontSize: 18, lineHeight: 1.8, marginBottom: 24, textAlign: 'left' }}>
-                I’m a builder who enjoys turning ambitious ideas into real products. I work across AI and ML, IoT, robotics and full stack development, especially where software and hardware come together to solve real problems.
+                Aspiring to be an <span style={{ color: 'var(--ghost)', fontWeight: 600 }}>AI Engineer</span> and <span style={{ color: 'var(--ghost)', fontWeight: 600 }}>Forward Deployed Engineer</span>, I’m a builder who enjoys turning ambitious ideas into real, field-ready products. I practice <span style={{ color: 'var(--teal)', fontWeight: 600 }}>SDD (Spec-Driven Development)</span> across AI and ML, IoT, robotics, and full stack development — especially where software and hardware come together to solve real problems.
+              </p>
 
-I enjoy taking on difficult problems, learning along the way and figuring things out when there’s no obvious answer. Beyond technology, I enjoy writing books and sharing ideas through public speaking. I like building, experimenting, breaking things, fixing them and pushing an idea until it feels genuinely useful. For me, it’s not just about making something work. It’s about making it better. 
-
+              <p style={{ fontFamily: 'Rajdhani, sans-serif', color: 'var(--stone)', fontSize: 18, lineHeight: 1.8, marginBottom: 24, textAlign: 'left' }}>
+                I enjoy taking on difficult problems, learning along the way, and figuring things out when there’s no obvious answer. Beyond technology, I enjoy writing books and sharing ideas through public speaking. I like building, experimenting, breaking things, fixing them, and pushing an idea until it feels genuinely useful. For me, it’s not just about making something work. It’s about making it better.
               </p>
               
               <p style={{ fontFamily: 'Rajdhani, sans-serif', color: 'var(--stone)', fontSize: 18, lineHeight: 1.8, textAlign: 'left' }}>

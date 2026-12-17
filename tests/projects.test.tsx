@@ -37,10 +37,13 @@ vi.mock("framer-motion", () => {
 afterEach(cleanup);
 
 describe("Projects section", () => {
-  it("renders strictly the 9 curated projects in the specified order", () => {
+  it("renders strictly the 12 curated projects in the specified order", () => {
     state.data = [];
     render(<Projects />);
 
+    expect(screen.getByText("PhoneMon")).toBeTruthy();
+    expect(screen.getByText("Anilingo")).toBeTruthy();
+    expect(screen.getByText("Daily Planner")).toBeTruthy();
     expect(screen.getByText("ClaimShield Nexus")).toBeTruthy();
     expect(screen.getByText("CacheFusion")).toBeTruthy();
     expect(screen.getByText("Notezilla 2.0")).toBeTruthy();
@@ -52,27 +55,27 @@ describe("Projects section", () => {
     expect(screen.getByText("Baby Monitoring System")).toBeTruthy();
 
     const viewCodeLinks = screen.getAllByRole("link", { name: /View code/i });
-    expect(viewCodeLinks).toHaveLength(9);
+    expect(viewCodeLinks).toHaveLength(12);
 
     const liveDemos = screen.getAllByRole("link", { name: /Live demo/i });
-    expect(liveDemos.length).toBeGreaterThanOrEqual(3);
+    expect(liveDemos.length).toBeGreaterThanOrEqual(4);
   });
 
   it("updates active index when clicking next and previous buttons", () => {
     state.data = [];
     render(<Projects />);
 
-    expect(screen.getByText("01 / 09")).toBeTruthy();
+    expect(screen.getByText("01 / 12")).toBeTruthy();
 
     const nextBtn = screen.getByRole("button", { name: /Next project/i });
     fireEvent.click(nextBtn);
 
-    expect(screen.getByText("02 / 09")).toBeTruthy();
+    expect(screen.getByText("02 / 12")).toBeTruthy();
 
     const prevBtn = screen.getByRole("button", { name: /Previous project/i });
     fireEvent.click(prevBtn);
 
-    expect(screen.getByText("01 / 09")).toBeTruthy();
+    expect(screen.getByText("01 / 12")).toBeTruthy();
   });
 
   it("merges live github repos data when available", () => {
